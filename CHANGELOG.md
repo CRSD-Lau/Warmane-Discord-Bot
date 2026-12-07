@@ -2,6 +2,10 @@
 
 All notable changes to PizzaWarriors Armory Bot are documented here.
 
+## Archive security maintenance - 2026-12-07
+
+- Update the locked ws dependency from 8.21.3 to 8.23.1 for [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr). The active bot is maintained in PizzaWarriors-Armory-Bot.
+
 ## [1.0.0] - 2026-08-09
 
 ### Added
